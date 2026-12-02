@@ -2,6 +2,23 @@
 
 Changelog of rimfrost-template-regel-komplettering.
 
+## 0.2.0 (2026-12-02)
+
+### Features
+
+-  add V005 migration for handlaggning_instance_base_url column ([db22c](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/db22c5ac6e200d6) Ulf Slunga)  
+-  bump rimfrost-framework-regel-komplettering to 0.5.0 and rimfrost-framework-regel to 1.7.1 ([a04c3](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/a04c3c0af5e4019) Ulf Slunga)  
+
+### Bug Fixes
+
+-  Bump rimfrost-framework-regel-komplettering version to 0.4.4 ([8ebb2](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/8ebb29cf4d6c5ca) Lars Persson)  
+
+### Dependency updates
+
+- update dependency se.fk.rimfrost.framework.regel:rimfrost-framework-regel to v1.7.0 ([7fc61](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/7fc61904d69e836) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([252da](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/252da2aaf171c40) renovate[bot])  
+## rimfrost-1_3 (2026-11-23)
+
 ## 0.1.0 (2026-11-23)
 
 ### Features
