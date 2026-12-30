@@ -2,6 +2,22 @@
 
 Changelog of rimfrost-template-regel-komplettering.
 
+## 0.3.0 (2026-12-26)
+
+### Features
+
+-  bump rimfrost-framework-regel-komplettering to 0.6.0 so the SID check sends anvandare as Idtyp (FKPOC-1653) ([13a89](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/13a894cc0261dd3) LisaWedin_Ductus)  
+
+### Bug Fixes
+
+-  **deps**  update dependency se.fk.rimfrost.framework.regel.oul:rimfrost-framework-regel-oul-openapi-jaxrs-spec to v0.0.6 ([4742c](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/4742cb60f2b2fdf) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.awaitility:awaitility to v4.4.1 ([da0c5](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/da0c5a51368b874) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([f0131](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/f0131b81d14756b) renovate[bot])  
+- update dependency org.awaitility:awaitility to v4.4.0 ([8df29](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/8df29d8ec56e79c) renovate[bot])  
+- update dependency se.fk.rimfrost.framework.regel:rimfrost-framework-regel to v1.7.2 ([af989](https://github.com/Forsakringskassan/rimfrost-template-regel-komplettering/commit/af989d2dce3aa73) renovate[bot])  
 ## 0.2.0 (2026-12-02)
 
 ### Features
